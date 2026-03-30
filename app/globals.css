@@ -1,0 +1,36 @@
+body {
+  margin:0;
+  background: linear-gradient(135deg,#0a0a0a,#000,#1a0000);
+  color:white;
+  font-family: Arial;
+  overflow-x:hidden;
+}
+
+.bg-anim {
+  position: fixed;
+  width:200%;
+  height:200%;
+  background: radial-gradient(circle,#ff000020,transparent);
+  animation: move 10s linear infinite;
+}
+
+@keyframes move {
+  0% {transform: translate(-25%,-25%)}
+  50% {transform: translate(25%,25%)}
+  100% {transform: translate(-25%,-25%)}
+}
+
+.glass {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(25px);
+  border:1px solid rgba(255,255,255,0.1);
+}
+
+.btn {
+  background: linear-gradient(45deg,#ff0000,#ff4d4d);
+  box-shadow:0 0 30px rgba(255,0,0,0.6);
+  transition:.3s;
+}
+.btn:hover {
+  transform:scale(1.1);
+}
